@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Қасым Хан — Қазақ Хандығының Алтын Ғасыры</title>
+    <style>
+        /* 1. ФОН В КАЗАХСКОМ СТИЛЕ (Золотые/Коричневые тона) */
+        body {
+            font-family: 'Times New Roman', serif;
+            margin: 0;
+            padding: 0;
+            /* Необходимый фон (имитация орнамента через CSS) */
+            background-color: #f7f2e6; /* Ашық бежевый түс */
+            background-image: repeating-linear-gradient(
+                45deg,
+                #d4ac61 0%, /* Алтын-қоңыр */
+                #d4ac61 5px,
+                #f7f2e6 5px, /* Ашық түс */
+                #f7f2e6 10px
+            );
+            background-size: 20px 20px;
+            
+            color: #1a1a1a;
+            line-height: 1.8;
+        }
+
+        /* 2. ОСНОВНОЙ КОНТЕЙНЕР (С золотой рамкой) */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 50px auto;
+            background-color: rgba(255, 255, 255, 0.95); /* Жартылай мөлдір фон */
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 4px solid #b8860b; /* Алтын жиек */
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        /* Тақырып */
+        header {
+            width: 100%;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #964B00; /* Қоңыр түс */
+            font-size: 3.5em;
+            border-bottom: 3px solid #b8860b; /* Алтын түс */
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        /* Фотосурет және қысқа ақпарат блогы */
+        .profile-block {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            max-width: 350px;
+            height: auto;
+            border-radius: 10px;
+            border: 5px solid #b8860b; /* Алтын жиек */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            margin-bottom: 20px;
+        }
+
+        .key-facts {
+            background-color: #fff8e8; /* Ашық кремді түс */
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #d4ac61;
+            text-align: left;
+        }
+
+        .key-facts h2 {
+            color: #964B00;
+            margin-top: 0;
+            text-align: center;
+        }
+
+        .key-facts ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .key-facts li strong {
+            color: #5d390c;
+        }
+        
+        /* Толық ақпарат блогы */
+        .info-block {
+            flex: 2;
+            min-width: 450px;
+        }
+
+        .info-block h2 {
+            color: #964B00;
+            border-bottom: 2px solid #b8860b;
+            padding-bottom: 5px;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        /* ФОТОГАЛЕРЕЯ */
+        .photo-gallery {
+            width: 100%;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .photo-gallery h2 {
+            color: #964B00;
+            border-bottom: 2px solid #b8860b;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+
+        .gallery-images {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .gallery-images img {
+            width: 30%; /* Қатардағы 3 сурет */
+            min-width: 200px;
+            height: auto;
+            border-radius: 8px;
+            border: 3px solid #d4ac61;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s;
+        }
+        .gallery-images img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Қасым Хан (1445–1521)</h1>
+            <p><strong>Қазақ хандығын гүлдендірген, мемлекетті біріктіруші ұлы билеуші.</strong></p>
+        </header>
+
+        <div class="profile-block">
+            <img src="https://avatars.mds.yandex.net/i?id=b740ee7ebede2f3a2d93b3c0a6de72b902b57109-10928869-images-thumbs&n=13" alt="Қасым ханның портреті" class="profile-img">
+            
+            <div class="key-facts">
+                <h2>Негізгі деректер</h2>
+                <ul>
+                    <li><strong>Өмір сүрген жылдары:</strong> шамамен 1445 — 1521</li>
+                    <li><strong>Билік еткен жылдары:</strong> 1511/1512 — 1518/1521</li>
+                    <li><strong>Әкесі:</strong> Жәнібек хан (хандықтың негізін қалаушы)</li>
+                    <li><strong>Басты жетістігі:</strong> Халық санын 1 млн адамға жеткізді, берік мемлекеттілік құрды.</li>
+                    <li><strong>Заңы:</strong> «Қасым ханның қасқа жолы» атты заңдар жинағын енгізді.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="info-block">
+            <h2>Өмірі және Ұлы Билігі</h2>
+            <p>Қазақ хандығының негізін қалаушылардың бірі – Жәнібек ханның ұлы Қасым хан Қазақстан тарихындағы ең маңызды тұлғалардың бірі болып саналады. Оның билігі хандықтың *«Алтын ғасыры»* болып есептеледі. Жас кезінен бастап ол өзін дарынды қолбасшы және дана саясаткер ретінде танытты.</p>
+            
+            <h2>Мемлекеттің Кеңеюі</h2>
+            <p>Қасым хан тұсында Қазақ хандығы өзінің ең үлкен аумағына жетті. Оның билігіне батыста Жайық өзенінен шығыста Моғолстанға дейін, солтүстіктегі Самарқанд пен Бұхара шекараларынан Сібір хандығына дейінгі зор аумақтар кірді. Ол бытыраңқы қазақ рулары мен тайпаларын біртұтас мемлекетке біріктіре алды.</p>
+            
+            <h2>«Қасым ханның қасқа жолы» Заңдар Жинағы</h2>
+            <p>Қасым ханның ең маңызды саяси ісі – әдет-ғұрып құқығының жинағы – «Қасым ханның қасқа жолы» . Бұл заң бес бөлімнен тұрып, өмірдің барлық салаларын реттеді: әскери іс, мүліктік даулар, сот ісі, көшпенділердің құқықтары мен міндеттері. Бұл заң кейінгі қазақ құқықтық жүйелерінің негізіне айналды.</p>
+
+            <h2>Халықаралық Танылуы</h2>
+            <p>Дәл Қасым хан тұсында Қазақ хандығы алғаш рет кең халықаралық танымал болды. Ол Мәскеу мемлекетімен (III Иван) және басқа да көрші мемлекеттермен дипломатиялық қарым-қатынастар орнатты. Оның күші мен беделі оған тәуелсіз сыртқы саясат жүргізуге мүмкіндік беріп, өз халқына бейбітшілік пен өркендеуді қамтамасыз етті.</p>
+       
+            <h2>Ұрпақтары</h2>
+            <p>Қасым ханның тарихта үш ұлының аты қалған. Олар: Мамаш, Хақназар хандар және Әбілқайыр сұлтан. Мамаш хан Қазақ хандығының тарихындағы аласапыран кезеңде билік етіп, қақтығыс кезінде қаза тапқан. Ал Хақназар хан қазақ халқының тарихында ұлы билеуші ретінде қалғаны белгілі. Әбілқайыр сұлтан Әзірбайджан шахы Исмаилмен болған шайқаста 1511 жылы қаза болған. Ал Қасымның немерелеріне келсек, Мамаш ханның ұрпақтары туралы белгісіз. Әбілқайырдың ұрпағы жоқ. Хақназардың үш ұлы бар олар:Мыңғатай, Дінмұхаммед (Тыным) және Бозғыл. Мыңғатай мен Бозғыл сұлтандар 1579 жылы Ташкент әміршісі Баба сұлтанның қолынан қаза болды.Тыным сұлтан Ташкент уәлаятының әміршісі және Ұлы жүздің ханы болған. Кейбір деректерде Тұрсын Мұхаммед хан сол Дінмұхаммедтің ұрпағы деп айтылады.</p>
+            
+            
+         </div>
+        <div class="photo-gallery">
+            <h2>Басқа Портреттері мен Суреттері</h2>
+            <div class="gallery-images">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxxu69x5ZAe_UsrnS0EPA12kEgoWmLKwuZQg&s" alt="Қасым ханның портреті 2">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMdBIpUssJMVhx9Q2evC_Txq7Cyh_iUKI_mQ&s" alt="Қасым ханның портреті 3">
+                <img src="https://kaztag.kz/upload/resize_cache/iblock/34b/881_500_2/kasym-khan.png?1750447249750585" alt="Қасым ханның портреті 4">
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
